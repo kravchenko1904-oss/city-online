@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1b2a22">
+<title>Новоград</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Unbounded:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div id="app">
+  <canvas id="cv"></canvas>
+
+  <!-- Загрузка -->
+  <div class="loading" id="loading">
+    <div class="logo">НОВО<b>ГРАД</b></div>
+    <div class="skyline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p id="load-msg">Строим город…</p>
+  </div>
+
+  <!-- HUD -->
+  <div class="hud" id="hud" hidden>
+    <div class="hud-tl">
+      <div class="money"><span class="cash-ic">₽</span><b id="money">0</b></div>
+      <div class="lvl"><span id="lvl">1</span><i><b id="xpbar"></b></i></div>
+      <div class="chatlog" id="chatlog"></div>
+    </div>
+    <div class="hud-tr">
+      <canvas id="mini" width="220" height="220"></canvas>
+      <div class="hud-btns">
+        <button class="hb" id="b-mine" aria-label="Мои участки">🏠</button>
+        <button class="hb" id="b-top" aria-label="Рейтинг">🏆</button>
+        <button class="hb" id="b-chat" aria-label="Чат">💬</button>
+        <button class="hb" id="b-help" aria-label="Помощь">❔</button>
+      </div>
+    </div>
+    <div class="job-bar" id="job-bar" hidden><span>📦 Доставка · <b id="job-pay"></b> · <span id="job-dist"></span></span><button id="b-cancel">✕</button></div>
+    <div class="stick" id="stick"><i id="knob"></i></div>
+    <div class="acts" id="acts"></div>
+  </div>
+
+  <!-- Чат -->
+  <form class="chatbar" id="chatbar" hidden autocomplete="off">
+    <input id="chat-in" maxlength="80" placeholder="Сообщение всем жителям…">
+    <button>➤</button>
+  </form>
+
+  <!-- Листы -->
+  <div class="sheet-wrap" id="sheet" hidden>
+    <div class="sheet">
+      <button class="x" id="sheet-x" aria-label="Закрыть">✕</button>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="money-fly" id="money-fly" hidden></div>
+</div>
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

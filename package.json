@@ -1,0 +1,10 @@
+{
+  "name": "novograd",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Новоград — онлайн-город в Telegram Mini App",
+  "main": "server/index.js",
+  "scripts": { "start": "node server/index.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "pg": "8.13.1", "ws": "8.18.3" }
+}

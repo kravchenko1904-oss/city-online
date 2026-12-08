@@ -16,7 +16,7 @@ npm test
 | Переменная | Что это |
 |---|---|
 | `BOT_TOKEN` | токен бота из @BotFather (только в Render, никому не присылать) |
-| `WEBAPP_URL` | адрес игры, например `https://novograd.onrender.com` |
+| `WEBAPP_URL` | адрес игры; на Render подставляется сам, можно не задавать |
 | `DATABASE_URL` | строка подключения к PostgreSQL (Neon). Без неё прогресс пропадает при перезапуске |
 | `ALLOW_GUESTS=1` | пускать без Telegram (для проверки) |
 | `START_MONEY` | стартовые деньги, по умолчанию 5000 |
@@ -25,7 +25,7 @@ npm test
 ## Деплой на Render
 
 1. New → Blueprint → выбрать этот репозиторий (файл `render.yaml`).
-2. Вписать `BOT_TOKEN`, `WEBAPP_URL` (адрес сервиса), по желанию `DATABASE_URL`.
+2. Вписать `BOT_TOKEN`, по желанию `DATABASE_URL`.
 3. Открыть бота и нажать /start → «🏙 Играть».
 
 ## Как устроено
